@@ -1,0 +1,6 @@
+vagrant
+
+what vagrant is ?
+vagrant is the goal is to solve the problem of it works on my machine it doesn't work on production on it or it works on my machine it doesn't work on this on other developers machine that happens because somewhere along the road you might be on a different operating system say your machine is mac or windows machine and you're pushing it out to a linux you know server that alone cause problems you might be running wamp or mamp on your computer or installation of apache slack or you have a different toolset that you're using then another developer at any rate your environments are not the same so solve that by spinning up a virtual machine in our computer that's extact same thing we're going to be pushing to staging or production so we will use virtualBox and vagrant to spin up.
+
+When you run provising script against your virtual machine exactly as you would aginst staging or production so the provisioning it will install the correct version of software and user permission and it will install any other software configuration 
